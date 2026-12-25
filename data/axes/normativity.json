@@ -1,0 +1,51 @@
+{
+  "id": "NORMATIVITY",
+  "relation": "WORLD",
+  "territory": "NATURE_LIVING",
+  "aliases": {
+    "fr": ["source de la norme", "institution des normes"],
+    "en": ["source of the norm", "institution of norms"]
+  },
+  "label": { "fr": "La source des normes", "en": "The source of norms" },
+  "question": {
+    "fr": "D'où vient la norme — et qui peut l'instituer ?",
+    "en": "Where does the norm come from — and who can institute it?"
+  },
+  "stakes": {
+    "fr": "Décider si une norme peut venir d'ailleurs que des vivants qui la tiennent. Si les normes sont données, juger une configuration consiste à la mesurer à un étalon qui ne dépend de personne : la rivière endiguée est alors un écart, une perte, un défaut de conformité, et la mesure se tient hors du monde — donc hors de toute enquête située. Si les normes sont instituées, il n'y a pas d'ordre neutre : ce qui vaut se décide depuis les vivants qui tiennent leurs normes dans un milieu qui les conditionne en retour, et rien — pas même la vie — ne se juge depuis un point qui surplombe. Trancher, c'est décider si le critère d'un acte peut exister hors de la condition que cet acte transforme.",
+    "en": "Deciding whether a norm can come from anywhere other than the living beings that hold it. If norms are given, judging a configuration means measuring it against a standard that depends on no one: the dammed river is then a deviation, a loss, a failure of conformity, and the measure stands outside the world — and so outside any situated inquiry. If norms are instituted, there is no neutral order: what is worth something is decided from the living beings that hold their norms in a milieu which conditions them in return, and nothing — not even life — is judged from a point that overlooks. To settle this is to decide whether the criterion of an act can exist outside the condition that act transforms."
+  },
+  "layer": "THEORY",
+  "type": "BIPOLAR",
+  "poles": [
+    {
+      "id": "GIVEN_NORMS",
+      "label": { "fr": "Les normes sont données", "en": "Norms are given" },
+      "description": {
+        "fr": "La norme précède les vivants qu'elle règle : elle est inscrite dans l'ordre des choses, dans la forme de l'espèce, dans la loi de la nature ou dans une mesure que nul n'a posée. Est normal ce qui s'y conforme ; l'écart est un défaut, le pathologique un manque, et le milieu n'est que le décor où la norme se vérifie. On peut donc juger une configuration du dehors, en la rapportant à un étalon qui ne dépend d'aucun de ceux qu'elle fait vivre.",
+        "en": "The norm precedes the living beings it rules: it is inscribed in the order of things, in the form of the species, in the law of nature, or in a measure that no one has laid down. What conforms to it is normal; deviation is a defect, the pathological a lack, and the milieu is merely the setting where the norm is checked. One can therefore judge a configuration from outside, by referring it to a standard that depends on none of those it keeps alive."
+      },
+      "figures": [
+        { "slug": "plato", "name": { "fr": "Platon", "en": "Plato" } },
+        { "slug": "aristotle", "name": { "fr": "Aristote", "en": "Aristotle" } }
+      ]
+    },
+    {
+      "id": "INSTITUTED_NORMS",
+      "label": { "fr": "Les normes sont instituées", "en": "Norms are instituted" },
+      "description": {
+        "fr": "Il n'y a de norme que pour un vivant : le vivant est ce qui pose ses normes dans un milieu qui le conditionne en retour, et il n'y a pas d'ordre neutre des normes. Est normal ce qui tient sa norme de soi ; le pathologique n'est pas un écart quantitatif à une moyenne mais une autre allure de vie, une moindre puissance d'instituer, et la santé la capacité d'en instituer de nouvelles. Ce qui exige n'est donc pas une forme tenue de l'extérieur, mais ce qui tient sa norme de soi — et rien, pas même la condition, ne peut alors revendiquer : la condition n'institue pas, elle est ce dont la normativité du vivant se fait.",
+        "en": "There is a norm only for a living being: the living being is what lays down its norms in a milieu that conditions it in return, and there is no neutral order of norms. What holds its norm from itself is normal; the pathological is not a quantitative deviation from an average but another style of life, a lesser power to institute, and health is the capacity to institute new norms. What makes a demand is therefore not a form held from outside, but what holds its norm from itself — and nothing, not even the condition, can then lay claim: the condition does not institute, it is what the normativity of the living is made of."
+      },
+      "figures": [
+        { "slug": "canguilhem", "name": { "fr": "Canguilhem", "en": "Canguilhem" } },
+        { "slug": "simondon", "name": { "fr": "Simondon", "en": "Simondon" } }
+      ]
+    }
+  ],
+  "core": false,
+  "difficulty": 3,
+  "clusters": [],
+  "relatedAxes": ["CAUSALITY", "HUMAN_NATURE", "MORAL_SCOPE", "MORAL_SOURCE", "TECHNOLOGY"],
+  "updatedAt": "2026-12-25T12:40:00.000Z"
+}

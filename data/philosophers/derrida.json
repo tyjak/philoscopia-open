@@ -1,18 +1,159 @@
 {
   "kind": "PHILOSOPHER",
-  "stub": true,
   "id": "derrida",
+  "fullName": { "fr": "Jacques Derrida", "en": "Jacques Derrida" },
   "name": { "fr": "Derrida", "en": "Derrida" },
-  "aliases": { "fr": ["derridien", "derridienne"], "en": ["Derridean"] },
+  "tagline": {
+    "fr": "Refuser l'origine simple : ce qu'une tradition tient pour un fondement — le sens, la présence, le propre de l'homme — s'est constitué rétroactivement, comme l'effet d'une différence plus ancienne que toute présence.",
+    "en": "Refusing the simple origin: what a tradition holds to be a foundation — meaning, presence, the proper of man — was constituted retroactively, as the effect of a difference older than any presence."
+  },
+  "aliases": {
+    "fr": ["derridien", "derridienne", "déconstructionniste"],
+    "en": ["Derridean", "deconstructionist"]
+  },
   "summary": {
-    "fr": "Philosophe français, fondateur de la déconstruction. Sur le pardon : le pardon véritable ne pardonne que l'impardonnable, comme un don inconditionnel qui excède toute logique d'échange ou de mérite.",
-    "en": "French philosopher, founder of deconstruction. On forgiveness: true forgiveness forgives only the unforgivable, an unconditional gift that exceeds any logic of exchange or desert."
+    "fr": "Philosophe français né à El Biar (Alger), mort à Paris. Traducteur et commentateur de <ph id='husserl'>Husserl</ph> — sa traduction de <w>L'Origine de la géométrie</w>, en 1962, ouvre sur une lecture de la phénoménologie qui marque toute l'œuvre —, il publie en 1967 <w>De la grammatologie</w>, <w>L'Écriture et la différence</w> et <w>La Voix et le phénomène</w>, et donne le nom de déconstruction à une lecture qui n'est pas une méthode pour détruire : elle montre que ce qu'on prend pour un fondement s'est constitué comme effet d'un renvoi, jamais comme une origine pleine. De là les notions qui circulent d'un bout à l'autre de l'œuvre : la <c>différance</c>, la <c>trace</c>, le <c>supplément</c>, la <c>khôra</c>, le <c>pharmakon</c> — ce « remède-poison » que <w>La pharmacie de Platon</w>, dans <w>La dissémination</w>, place avant l'opposition du vrai et du faux. Il enseigne à la Sorbonne, à l'École normale supérieure, puis à l'EHESS, et intervient sur le pardon (<w>Le siècle et le pardon</w>, 1999), sur la question de l'animal (séminaire de 1997-1998, publié en 2006 sous le titre <w>L'animal que donc je suis</w>) et sur la technique, dans un dialogue critique avec son ancien élève <ph id='stiegler'>Stiegler</ph> (<w>Échographies de la télévision</w>, 1996).",
+    "en": "French philosopher, born in El Biar (Algiers), died in Paris. A translator and commentator of <ph id='husserl'>Husserl</ph> — his translation of <w>Edmund Husserl's Origin of Geometry</w>, in 1962, opens onto a reading of phenomenology that marks his whole work — he published in 1967 <w>Of Grammatology</w>, <w>Writing and Difference</w> and <w>Speech and Phenomena</w>, and gave the name deconstruction to a reading that is not a method of destruction: it shows that what is taken for a foundation was constituted as the effect of a referral, never as a full origin. Hence the notions running through the whole work: <c>différance</c>, the <c>trace</c>, the <c>supplement</c>, <c>khôra</c>, the <c>pharmakon</c> — that 'remedy-poison' which <w>Plato's Pharmacy</w>, in <w>Dissemination</w>, places before the opposition of true and false. He taught at the Sorbonne, at the École normale supérieure and then at the EHESS, and intervened on forgiveness (<w>On Forgiveness</w>, 1999), on the question of the animal (a 1997-1998 seminar, published in 2006 as <w>The Animal That Therefore I Am</w>) and on technics, in a critical dialogue with his former student <ph id='stiegler'>Stiegler</ph> (<w>Echographies of Television</w>, 1996)."
   },
   "nationality": { "fr": "Français", "en": "French" },
   "birth": 1930,
   "death": 2004,
   "language": "fra",
   "movements": [],
-  "updatedAt": "2026-06-26T00:00:00.000Z",
+  "entries": [
+    {
+      "axisId": "TECHNOLOGY",
+      "status": "REJECTS_ALTERNATIVE",
+      "note": {
+        "fr": "Demander si la technique améliore ou dégrade la condition humaine suppose qu'elle soit un moyen qu'on pourrait juger du dehors : or le <c>pharmakon</c> n'est ni remède ni poison, il est ce qui rend l'opposition possible — un même mot, dit <w>La pharmacie de Platon</w>, porte les deux sens, et c'est ce qui empêche l'un ou l'autre d'être premier. Derrida ne tranche donc pas pour un pôle, et pas davantage pour un juste milieu : il montre que la valence est un effet second, chaque fois décidé par une inscription datée (l'écriture dépréciée du <w>Phèdre</w>, la prothèse technique, l'archive numérique), jamais par la nature de la chose. La question « la technique est-elle bonne ou mauvaise ? » est pour lui une question mal posée, parce qu'elle présuppose que ce qui est en jeu soit un être et non une différance.",
+        "en": "Asking whether technics improves or degrades the human condition presupposes that it is a means that could be judged from outside: yet the <c>pharmakon</c> is neither remedy nor poison, it is what makes the opposition possible — a single word, says <w>Plato's Pharmacy</w>, carries both senses, and that is what prevents either of them from coming first. Derrida therefore settles for no pole, and no more for a middle way: he shows that valence is a secondary effect, each time decided by a dated inscription (the depreciated writing of the <w>Phaedrus</w>, the technical prosthesis, the digital archive), never by the nature of the thing. The question 'is technics good or bad?' is, for him, badly put, because it presupposes that what is at stake is a being rather than a différance."
+      }
+    },
+    {
+      "axisId": "MORAL_CIRCLE",
+      "status": "REJECTS_ALTERNATIVE",
+      "note": {
+        "fr": "L'alternative — réserver le cercle moral aux humains, ou l'étendre aux animaux — suppose qu'il existe un <c>propre de l'homme</c> qu'il s'agirait de mesurer. Derrida refuse les deux termes, et pour la même raison : le propre de l'homme est un défaut de propriété, et la limite n'est pas une mais multiple, hétérogène, innombrable — « l'animal » est un mot singulier pour des vivants sans commune mesure. Dans <w>L'animal que donc je suis</w>, la formule de la tradition (l'homme « nu, sans chaussures, sans armes ») est retournée : ce n'est pas la privation qui fait la dignité de l'homme, c'est elle qui a été transformée en titre de maîtrise. Il ne demande donc pas qu'on élargisse le cercle, mais qu'on cesse de traiter la limite comme un fondement.",
+        "en": "The alternative — reserving the moral circle for humans, or extending it to animals — presupposes a <c>proper of man</c> to be measured. Derrida refuses both terms, and for the same reason: the proper of man is a default of property, and the limit is not one but multiple, heterogeneous, countless — 'the animal' is a single word for living beings with no common measure. In <w>The Animal That Therefore I Am</w>, the traditional formula (man 'naked, without shoes, without weapons') is turned around: it is not privation that makes human dignity, it is privation that has been converted into a title of mastery. He therefore does not ask for the circle to be widened, but asks that the limit stop being treated as a foundation."
+      }
+    },
+    {
+      "axisId": "FORGIVENESS",
+      "status": "POSITIONED",
+      "declaredValue": { "kind": "scalar", "value": -1 },
+      "epistemicStatus": "EXPLICIT",
+      "salience": "MAJOR",
+      "justification": {
+        "text": {
+          "fr": "Le pardon n'est tel, chez Derrida, qu'inconditionnel : dès qu'il exige des excuses, une réparation, un repentir ou un amendement, il redevient négociation, échange, sanction — bien des choses respectables, mais pas un pardon. Il faut donc que le pardon excède toute économie, toute proportion, tout mérite ; et c'est pourquoi, à la limite, seules les fautes impardonnables et imprescriptibles donnent lieu à un pardon véritable. Cette thèse est portée jusqu'à son point le plus inconfortable : l'impardonnable doit être pardonné comme impardonnable, sans que la grandeur du pardon vienne absoudre quoi que ce soit. Derrida soutient en même temps que cette exigence inconditionnelle ne se traduit pas directement en politique — elle reste l'instance qui empêche les réconciliations calculées de se croire accomplies.",
+          "en": "Forgiveness, for Derrida, is such only if unconditional: as soon as it demands excuses, reparation, repentance or amendment, it becomes negotiation, exchange, sanction — all of them respectable things, but not forgiveness. Forgiveness must therefore exceed every economy, every proportion, every desert; which is why, at the limit, only unforgivable and imprescriptible wrongs give rise to true forgiveness. The thesis is pushed to its most uncomfortable point: the unforgivable must be forgiven as unforgivable, without the greatness of forgiveness excusing anything. Derrida holds at the same time that this unconditional exigency does not translate directly into politics — it remains the instance that prevents calculated reconciliations from believing themselves accomplished."
+        },
+        "references": [
+          {
+            "fr": "Derrida, « Le siècle et le pardon », entretien avec Michel Wieviorka, Le Monde des débats, décembre 1999",
+            "en": "Derrida, 'On Forgiveness', in On Cosmopolitanism and Forgiveness, Routledge, 2001"
+          },
+          {
+            "fr": "Derrida, Pardonner : l'impardonnable et l'imprescriptible, Galilée, 2012",
+            "en": "Derrida, Pardonner: l'impardonnable et l'imprescriptible, Galilée, 2012"
+          }
+        ],
+        "strength": "STRONG"
+      }
+    },
+    {
+      "axisId": "METAPHILOSOPHY",
+      "status": "POSITIONED",
+      "declaredValue": { "kind": "weights", "weights": [0.05, 0.25, 0.2, 0.5] },
+      "epistemicStatus": "EXPLICIT",
+      "salience": "MAJOR",
+      "justification": {
+        "text": {
+          "fr": "La déconstruction n'est pas une contemplation : elle est un travail de lecture, indissociable d'une transformation des textes et des institutions de la philosophie — Derrida enseigne, intervient, réécrit le canon (Platon, Rousseau, Hegel, Husserl, <ph id='heidegger'>Heidegger</ph>). Mais elle ne prétend pas davantage révéler le sens du monde ni refaire le sujet : son ressort dominant est la clarification, en un sens très précis — exhiber les présupposés d'un discours, ce qu'il doit exclure pour se tenir, et la hiérarchie (parole/écriture, présence/absence, propre/impropre) qui le soutient. La part de transformation du monde est réelle (les interventions de 1968, le travail sur l'enseignement, les <w>États généraux de la philosophie</w>, puis les textes politiques des années 1990) mais seconde, et la part de transformation de soi est faible : la déconstruction n'est pas un exercice spirituel et Derrida s'en est défendu.",
+          "en": "Deconstruction is not contemplation: it is a labour of reading, inseparable from a transformation of the texts and institutions of philosophy — Derrida teaches, intervenes, rewrites the canon (Plato, Rousseau, Hegel, Husserl, <ph id='heidegger'>Heidegger</ph>). But it claims no more to reveal the meaning of the world or to remake the subject: its dominant spring is clarification, in a very precise sense — exhibiting the presuppositions of a discourse, what it must exclude in order to hold, and the hierarchy (speech/writing, presence/absence, proper/improper) that supports it. The share of world-transformation is real (the interventions of 1968, the work on teaching, the <w>Estates General of Philosophy</w>, then the political texts of the 1990s) but secondary, and the share of self-transformation is low: deconstruction is not a spiritual exercise, and Derrida said so."
+        },
+        "references": [
+          {
+            "fr": "Derrida, <w>L'Écriture et la différence</w> (1967) et <w>Marges de la philosophie</w> (1972) — « La différance »",
+            "en": "Derrida, <w>Writing and Difference</w> (1967) and <w>Margins of Philosophy</w> (1972) — 'Différance'"
+          },
+          {
+            "fr": "Derrida, « Les fins de l'homme », dans <w>Marges de la philosophie</w>, Minuit, 1972",
+            "en": "Derrida, 'The Ends of Man', in <w>Margins of Philosophy</w>, University of Chicago Press, 1982"
+          }
+        ],
+        "strength": "STRONG"
+      }
+    },
+    {
+      "axisId": "TIME_ORIENTATION",
+      "status": "POSITIONED",
+      "declaredValue": { "kind": "weights", "weights": [0.1, 0.2, 0.7] },
+      "epistemicStatus": "EXPLICIT",
+      "salience": "MAJOR",
+      "justification": {
+        "text": {
+          "fr": "Le motif dominant est la mémoire, mais une mémoire sans présence : la <c>trace</c> n'est pas un souvenir qu'on pourrait rappeler, elle est ce qui n'a jamais été vécu et qui pourtant laisse sa marque — l'écriture, l'archive, la signature, l'héritage. Derrida insiste sur le fait que nous sommes des héritiers : nous ne choisissons pas ce qui nous précède, et nous ne pouvons pas davantage le laisser tel quel — « un héritage n'est jamais donné, c'est toujours une tâche ». La part projectrice est secondaire mais réelle : l'à-venir, la promesse, la démocratie à venir, irréductibles à tout programme présent. Le présentisme, lui, est la position exacte qu'il refuse : il n'y a pas de présent pur, le présent est toujours travaillé par sa différance interne.",
+          "en": "The dominant motif is memory, but a memory without presence: the <c>trace</c> is not a recollection one could recall, it is what was never lived and yet leaves its mark — writing, the archive, the signature, inheritance. Derrida insists that we are heirs: we do not choose what precedes us, and we cannot leave it as it is either — 'an inheritance is never given, it is always a task'. The projective share is secondary but real: the to-come, the promise, the democracy to come, irreducible to any present programme. Presentism, for its part, is the very position he refuses: there is no pure present, the present is always worked through by its internal différance."
+        },
+        "references": [
+          {
+            "fr": "Derrida, <w>Spectres de Marx</w>, Galilée, 1993 — « l'héritage n'est jamais donné, c'est toujours une tâche »",
+            "en": "Derrida, <w>Specters of Marx</w>, Routledge, 1994"
+          },
+          {
+            "fr": "Derrida, <w>Mal d'archive : Une impression freudienne</w>, Galilée, 1995",
+            "en": "Derrida, <w>Archive Fever: A Freudian Impression</w>, University of Chicago Press, 1996"
+          },
+          {
+            "fr": "Derrida, <w>De la grammatologie</w>, Minuit, 1967, sur la trace comme origine non pleine",
+            "en": "Derrida, <w>Of Grammatology</w>, Johns Hopkins University Press, 1976, on the trace as a non-full origin"
+          }
+        ],
+        "strength": "STRONG"
+      }
+    },
+    {
+      "axisId": "HUMAN_PLACE_NATURE",
+      "status": "POSITIONED",
+      "declaredValue": { "kind": "weights", "weights": [0.05, 0.15, 0.8] },
+      "epistemicStatus": "INFERABLE",
+      "salience": "MAJOR",
+      "justification": {
+        "text": {
+          "fr": "La maîtrise est très exactement ce que Derrida met en question, non pas en proposant un autre rôle (gardien, intendant, membre) mais en montrant que le titre de « sujet maître de la nature et de l'animal » est fondé sur un défaut — « c'est paradoxalement à partir d'une faute ou d'un défaut de l'homme que celui-ci se fera sujet maître de la nature et de l'animal » (<w>L'animal que donc je suis</w>). Il ne se rallie pourtant pas explicitement à l'idée que l'humain serait un vivant parmi d'autres : il déplace la question, en soutenant qu'il n'y a pas une limite mais des limites hétérogènes, et que « l'homme » comme « l'animal » sont des noms qui recouvrent des multiplicités. La position est donc située du côté du « membre parmi d'autres » par la critique de la maîtrise, sans l'affirmation positive d'une appartenance — d'où un statut inféré plutôt qu'explicite.",
+          "en": "Mastery is exactly what Derrida calls into question — not by proposing another role (guardian, steward, member) but by showing that the title of 'subject, master of nature and of the animal' rests on a default: 'it is paradoxically from a fault or a default of man that he will make himself master subject of nature and of the animal' (<w>The Animal That Therefore I Am</w>). He does not, however, explicitly endorse the idea that the human is a living being among others: he displaces the question, arguing that there is not one limit but heterogeneous limits, and that 'man' as much as 'the animal' are names covering multiplicities. The position thus stands on the 'member among others' side through its critique of mastery, without the positive affirmation of a membership — hence its inferred rather than explicit status."
+        },
+        "references": [
+          {
+            "fr": "Derrida, <w>L'animal que donc je suis</w>, Galilée, 2006",
+            "en": "Derrida, <w>The Animal That Therefore I Am</w>, Fordham University Press, 2008"
+          },
+          {
+            "fr": "Derrida, <w>Séminaire : La bête et le souverain</w>, t. I (2001-2002), Galilée, 2008",
+            "en": "Derrida, <w>The Beast and the Sovereign</w>, vol. I, University of Chicago Press, 2009"
+          }
+        ],
+        "strength": "STRONG"
+      }
+    }
+  ],
+  "structuring": [
+    {
+      "axisId": "METAPHILOSOPHY",
+      "thesis": {
+        "fr": "La déconstruction est une manière de lire : elle ne produit pas une doctrine, elle travaille ce qu'une tradition doit exclure pour se tenir — c'est de là que tout le reste dérive.",
+        "en": "Deconstruction is a way of reading: it produces no doctrine, it works on what a tradition must exclude in order to hold — everything else derives from this."
+      }
+    },
+    {
+      "axisId": "TIME_ORIENTATION",
+      "thesis": {
+        "fr": "Il n'y a pas d'origine pleine ni de présent pur : ce que la tradition appelle un fondement s'est constitué en retour, et nous en héritons comme d'une tâche plutôt que comme d'un donné.",
+        "en": "There is no full origin and no pure present: what tradition calls a foundation was constituted in retrospect, and we inherit it as a task rather than as a given."
+      }
+    }
+  ],
+  "updatedAt": "2026-12-24T17:25:00.000Z",
   "validation": { "method": "NOT_VALIDATED" }
 }

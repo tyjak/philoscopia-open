@@ -1,0 +1,17 @@
+{
+  "id": "normativity",
+  "term": { "fr": "Normativité", "en": "Normativity" },
+  "aliases": {
+    "fr": ["normativité vitale", "pouvoir d'instituer des normes"],
+    "en": ["vital normativity", "power to institute norms"]
+  },
+  "definition": {
+    "fr": "Chez <ph id='canguilhem'>Canguilhem</ph>, la propriété du vivant d'instituer ses propres normes dans un milieu qui le conditionne en retour. La norme n'est pas une moyenne constatable mais une exigence posée par le vivant : est normal ce qui tient sa norme de soi, pathologique ce qui perd le pouvoir d'en instituer d'autres — non un écart mesurable, mais une autre allure de vie. La vie est ainsi normative et non simplement régulière, et il n'existe pas d'ordre des normes qui serait neutre : toute norme est celle d'un vivant dans son milieu.",
+    "en": "In <ph id='canguilhem'>Canguilhem</ph>, the property of a living being of instituting its own norms within a milieu that conditions it in return. The norm is not an observable average but a demand laid down by the living being: what holds its norm from itself is normal, and pathological is what loses the power to institute further norms — not a measurable deviation, but another style of life. Life is thus normative and not merely regular, and there is no order of norms that would be neutral: every norm is that of a living being in its milieu."
+  },
+  "relatedAxes": ["NORMATIVITY", "CAUSALITY", "MORAL_SOURCE"],
+  "relatedTerms": ["associated-milieu", "vitalism"],
+  "figure": { "slug": "canguilhem", "name": { "fr": "Canguilhem", "en": "Canguilhem" } },
+  "positions": [{ "axisId": "NORMATIVITY", "poleId": "INSTITUTED_NORMS" }],
+  "updatedAt": "2026-12-25T12:40:00.000Z"
+}

@@ -1,21 +1,71 @@
 {
   "kind": "PHILOSOPHER",
-  "stub": true,
   "id": "merleau-ponty",
-  "name": { "fr": "Merleau-Ponty", "en": "Merleau-Ponty" },
+  "name": {
+    "fr": "Merleau-Ponty",
+    "en": "Merleau-Ponty"
+  },
   "aliases": {
-    "fr": ["merleau-pontien", "merleau-pontienne"],
-    "en": ["Merleau-Pontian"]
+    "fr": [
+      "merleau-pontien",
+      "merleau-pontienne"
+    ],
+    "en": [
+      "Merleau-Pontian"
+    ]
   },
   "summary": {
     "fr": "Philosophe français, figure de la phénoménologie : il pense le « corps propre » comme sujet de la perception et foyer de notre présence au monde.",
     "en": "French philosopher, a leading figure of phenomenology: he thinks the \"lived body\" as the subject of perception and the locus of our presence to the world."
   },
-  "nationality": { "fr": "Français", "en": "French" },
+  "nationality": {
+    "fr": "Français",
+    "en": "French"
+  },
   "birth": 1908,
   "death": 1961,
   "language": "fra",
-  "movements": ["phenomenology"],
-  "updatedAt": "2026-06-21T00:00:00.000Z",
-  "validation": { "method": "NOT_VALIDATED" }
+  "movements": [
+    "phenomenology"
+  ],
+  "updatedAt": "2026-12-26T15:19:09.000Z",
+  "validation": {
+    "method": "NOT_VALIDATED"
+  },
+  "fullName": {
+    "fr": "Maurice Merleau-Ponty",
+    "en": "Maurice Merleau-Ponty"
+  },
+  "entries": [
+    {
+      "axisId": "NORMATIVITY",
+      "status": "POSITIONED",
+      "declaredValue": {
+        "kind": "weights",
+        "weights": [
+          0,
+          1
+        ]
+      },
+      "epistemicStatus": "EXPLICIT",
+      "salience": "MAJOR",
+      "justification": {
+        "text": {
+          "fr": "Dans le cours du jeudi 1954-1955 (« L'« institution » dans l'histoire personnelle et publique »), Merleau-Ponty oppose l'institution à la constitution — l'acte instantané d'un sujet souverain — pour penser une durée qui ne soit pas la sienne : « Si le sujet était instituant, non constituant, on comprendrait au contraire qu'il ne soit pas instantané. » Il appelle institution « ces événements d'une expérience qui la dotent de dimensions durables, par rapport auxquelles toute une série d'autres expériences auront sens, formeront une suite pensable ou une histoire ». Aucune norme n'est donc donnée avant ce qui la porte : ce qui est institué « peut être repris ensuite par lui-même ou par d'autres sans qu'il s'agisse d'une recréation totale ». Et cette institution n'est pas le propre de l'homme : « Il y a quelque chose comme une institution jusque dans l'animalité. » Elle est portée par des vivants, se transmet par apprentissage (« Le peintre apprend à peindre autrement en imitant ses devanciers ») — non donnée dans une nature inerte, non posée par un acte sans reprise.",
+          "en": "In the Thursday course of 1954-1955 ('L'institution dans l'histoire personnelle et publique'), Merleau-Ponty opposes institution to constitution — the instantaneous act of a sovereign subject — in order to think a duration that is not the subject's own: 'Si le sujet était instituant, non constituant, on comprendrait au contraire qu'il ne soit pas instantané.' He calls institution 'ces événements d'une expérience qui la dotent de dimensions durables, par rapport auxquelles toute une série d'autres expériences auront sens, formeront une suite pensable ou une histoire'. No norm is given before what carries it: what is instituted 'peut être repris ensuite par lui-même ou par d'autres sans qu'il s'agisse d'une recréation totale'. And this institution is not the privilege of humans: 'Il y a quelque chose comme une institution jusque dans l'animalité.' It is carried by living beings and transmitted by learning ('Le peintre apprend à peindre autrement en imitant ses devanciers') — not given in an inert nature, not posited by an act without resumption."
+        },
+        "references": [
+          {
+            "fr": "Résumés de cours. Collège de France 1952-1960, Gallimard, 1968 — résumé du cours du jeudi 1954-1955, « L'« institution » dans l'histoire personnelle et publique », p. 41-42.",
+            "en": "Résumés de cours. Collège de France 1952-1960, Gallimard, 1968 — abstract of the Thursday course of 1954-1955, p. 41-42."
+          }
+        ],
+        "strength": "STRONG"
+      },
+      "note": {
+        "fr": "Institution parmi les vivants, non dans la condition inerte : une rivière n'institue aucune norme propre, elle est ce dont la normativité des vivants se fait. Ce qui est institué n'est jamais achevé — il n'existe que repris, et seulement tant que d'autres vivants le portent.",
+        "en": "Institution among living beings, not in inert conditions: a river institutes no norm of its own; it is that out of which the normativity of living beings is made. What is instituted is never finished — it exists only in being resumed, and only as long as other living beings carry it."
+      }
+    }
+  ]
 }

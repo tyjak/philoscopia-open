@@ -1,0 +1,18 @@
+{
+  "id": "apprentissage",
+  "term": {
+    "fr": "Apprentissage",
+    "en": "Learning"
+  },
+  "aliases": {
+    "fr": ["apprendre", "apprentissage instituant"],
+    "en": ["learning", "apprenticeship"]
+  },
+  "definition": {
+    "fr": "L'apprentissage est ce par quoi un vivant reçoit d'un milieu sans s'y dissoudre — et c'est par là que quelque chose peut être institué : nul n'institue ce qu'il n'a pas d'abord appris, une langue, un geste, un tour de main, si bien qu'il n'y a de savoir transmissible ni instituable sans apprentissage. <ety>Du latin apprehendere, saisir, prendre avec soi.</ety> L'apprentissage n'est pas un préalable qu'on laisserait derrière soi : il est structurant, il est la forme même du passage entre le vivant et ce qui le conditionne. Une institution tient parce qu'elle est apprise ; sa mort est une rupture d'apprentissage, et ce qui survit sans être appris n'est plus qu'une trace. C'est là que le <c id='normativity'>pouvoir d'instituer</c> rencontre l'<c id='askesis'>askēsis</c>, l'exercice par lequel un vivant se forme. <ph id='dewey'>Dewey</ph> fait de l'apprentissage le cœur de l'éducation : une expérience continuée, non un dépôt à transmettre.",
+    "en": "Learning is what a living being undergoes in order to receive something from a milieu without dissolving into it — and it is through learning that anything can be instituted: no one institutes what he has not first learned, a language, a gesture, a knack, so that there is no transmissible or instituable knowledge without learning. <ety>From the Latin apprehendere, to seize, to take to oneself.</ety> Learning is not a preliminary left behind: it is structuring, the very form of the passage between the living being and what conditions it. An institution holds because it is learned; its death is a rupture of learning, and what survives without being learned is nothing but a trace. There the <c id='normativity'>power to institute</c> meets <c id='askesis'>askēsis</c>, the exercise by which a living being forms itself. <ph id='dewey'>Dewey</ph> makes learning the heart of education: continued experience, not a deposit to be transmitted."
+  },
+  "relatedAxes": ["NORMATIVITY", "KNOWLEDGE_SOURCE"],
+  "relatedTerms": ["normativity", "askesis", "mimesis", "spiritual-exercises"],
+  "updatedAt": "2026-12-26T00:00:00.000Z"
+}

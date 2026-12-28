@@ -1,17 +1,122 @@
 {
   "kind": "PHILOSOPHER",
-  "stub": true,
   "id": "stiegler",
+  "fullName": { "fr": "Bernard Stiegler", "en": "Bernard Stiegler" },
   "name": { "fr": "Stiegler", "en": "Stiegler" },
+  "tagline": {
+    "fr": "L'humain n'a pas d'essence à laquelle la technique s'ajouterait de l'extérieur : il se constitue en s'extériorisant dans des supports mnémotechniques, qui sont son poison et son remède.",
+    "en": "The human has no essence to which technics would be added from outside: it constitutes itself by exteriorising itself in mnemotechnical supports, which are both its poison and its remedy."
+  },
+  "aliases": {
+    "fr": ["stieglerien", "stieglerienne", "philosophie de la technique"],
+    "en": ["Stieglerian", "philosophy of technics"]
+  },
   "summary": {
-    "fr": "Philosophe français de la technique : pour lui, l'homme s'invente avec ses prothèses techniques, qui sont aussi sa mémoire, et le numérique en fait un enjeu politique majeur.",
-    "en": "French philosopher of technology: for him, the human invents itself with its technical prostheses, which are also its memory, and digital technology makes this a major political stake."
+    "fr": "Philosophe français, élève de <ph id='derrida'>Derrida</ph>, qui a dirigé sa thèse, et l'une des figures majeures de la philosophie de la technique. Sa thèse centrale s'énonce d'un mot : l'homme n'est pas un vivant qui aurait ensuite des outils, il est ce qui s'individue en s'extériorisant dans des supports techniques — écriture, instruments, puis machines mnémotechniques et algorithmes. Il nomme <c>pharmaka</c> ces supports : à la fois poison et remède, puisqu'ils portent la mémoire (la « rétention tertiaire ») et peuvent aussi capturer l'attention, standardiser les comportements et déposséder les savoirs. Il tire cette anthropologie technique de <ph id='simondon'>Simondon</ph>, de <ph id='husserl'>Husserl</ph> (la problématique de l'origine de la géométrie) et de la généalogie de Leroi-Gourhan, en soutenant que la « faute d'Épiméthée » — le vivant venu au monde « nu, sans défense » — n'est pas un accident de l'humain mais son origine : c'est le défaut qui oblige à la prothèse. Militant politique de la technique, cofondateur du groupe <w>Ars Industrialis</w> et de l'association <w>Institut de recherche et d'innovation</w>, il plaidait pour une « pharmacologie » : une politique et une thérapeutique du pharmakon, contre la fatalité de l'automatisation.",
+    "en": "French philosopher, a student of <ph id='derrida'>Derrida</ph>, who supervised his doctorate, and one of the major figures in the philosophy of technics. His central thesis can be put in a word: the human is not a living being who then acquires tools, it is what individuates itself by exteriorising itself in technical supports — writing, instruments, then mnemotechnical machines and algorithms. He calls these supports <c>pharmaka</c>: both poison and remedy, since they carry memory (the 'tertiary retention') and can also capture attention, standardise behaviour and dispossess knowledge. He draws this technical anthropology from <ph id='simondon'>Simondon</ph>, from <ph id='husserl'>Husserl</ph> (the problem of the origin of geometry) and from Leroi-Gourhan's genealogy, arguing that the 'fault of Epimetheus' — the living being born 'naked, defenceless' — is not an accident of the human but its origin: it is the default that obliges the prosthesis. A political activist of technics, co-founder of <w>Ars Industrialis</w> and of the <w>Institut de recherche et d'innovation</w>, he argued for a 'pharmacology': a politics and a therapeutics of the pharmakon, against the fatality of automation."
   },
   "nationality": { "fr": "Français", "en": "French" },
   "birth": 1952,
   "death": 2020,
   "language": "fra",
   "movements": [],
-  "updatedAt": "2026-10-11T00:00:00.000Z",
+  "entries": [
+    {
+      "axisId": "TECHNOLOGY",
+      "status": "POSITIONED",
+      "declaredValue": { "kind": "scalar", "value": 0.35 },
+      "epistemicStatus": "EXPLICIT",
+      "salience": "MAJOR",
+      "justification": {
+        "text": {
+          "fr": "Technicien du vivant : Stiegler refuse d'un même mouvement la technophobie et l'optimisme instrumental, puisque la technique est constitutive de la mémoire et de la pensée et non un moyen neutre qu'on jugerait du dehors — elle est <c>pharmakon</c>. Il n'en est pas moins un critique : sa thèse de la « prolétarisation » (la dépossession du savoir par la machine, d'abord ouvrière, aujourd'hui cognitive), sa dénonciation de l'automatisation et de l'« entropie » sociale, son refus d'un numérique livré aux industries de l'attention le placent du côté critique de l'axe. Le point décisif est que cette critique ne se fait jamais au nom d'une nature humaine à préserver, mais au nom de ce que la technique elle-même rend possible : d'où une position critique et non conservatrice.",
+          "en": "A technician of the living: Stiegler refuses technophobia and instrumental optimism in one and the same movement, since technics is constitutive of memory and thought and not a neutral means to be judged from outside — it is <c>pharmakon</c>. He is nonetheless a critic: his thesis of 'proletarianisation' (the dispossession of knowledge by the machine, first of workers, today of cognition), his denunciation of automation and social 'entropy', his refusal of a digital world handed over to the attention industries, all place him on the critical side of the axis. The decisive point is that this critique is never made in the name of a human nature to be preserved, but in the name of what technics itself makes possible: hence a critical and not a conservative position."
+        },
+        "references": [
+          {
+            "fr": "Stiegler, <w>La Technique et le temps</w>, t. 1 : <w>La Faute d'Épiméthée</w>, Galilée, 1994",
+            "en": "Stiegler, <w>Technics and Time, 1: The Fault of Epimetheus</w>, Stanford University Press, 1998"
+          },
+          {
+            "fr": "Stiegler, <w>Ce qui fait que la vie vaut la peine d'être vécue : De la pharmacologie</w>, Flammarion, 2010",
+            "en": "Stiegler, <w>What Makes Life Worth Living: On Pharmacology</w>, Polity, 2013"
+          }
+        ],
+        "strength": "STRONG"
+      }
+    },
+    {
+      "axisId": "TIME_ORIENTATION",
+      "status": "POSITIONED",
+      "declaredValue": { "kind": "weights", "weights": [0.05, 0.25, 0.7] },
+      "epistemicStatus": "EXPLICIT",
+      "salience": "MAJOR",
+      "justification": {
+        "text": {
+          "fr": "L'humain est un vivant dont la mémoire ne tient pas dans le corps : elle s'inscrit dans des supports qui survivent à chaque génération, et ces supports précèdent et portent l'héritage — c'est la mémoire technique qui fait qu'il y a de la transmission. Stiegler insiste donc sur l'antériorité : nous recevons nos outils, nos écritures, nos systèmes de calcul, et cette réception n'est pas une donnée mais une tâche, celle de « prendre soin » de ce dont nous héritons. La part projectrice est réelle — il parle de l'à-venir, de l'individuation collective, du « nous » à constituer — mais elle est seconde : l'avenir ne s'ouvre, pour lui, qu'en repassant par la transmission et en la soignant. Le présentisme est refusé absolument, l'attention au seul présent vivant étant précisément pour lui l'effet pathologique de l'économie industrielle du temps.",
+          "en": "The human is a living being whose memory does not fit in the body: it inscribes itself in supports that survive each generation, and these supports precede and carry the inheritance — it is technical memory that makes transmission possible at all. Stiegler therefore insists on anteriority: we receive our tools, our writings, our systems of calculation, and this reception is not a given but a task, that of 'taking care' of what we inherit. The projective share is real — he speaks of the to-come, of collective individuation, of the 'we' to be constituted — but it is secondary: the future opens, for him, only by going back through transmission and caring for it. Presentism is refused absolutely, attention to the living present alone being precisely the pathological effect of the industrial economy of time."
+        },
+        "references": [
+          {
+            "fr": "Stiegler, <w>La Technique et le temps</w>, t. 2 : <w>La Désorientation</w>, Galilée, 1996",
+            "en": "Stiegler, <w>Technics and Time, 2: Disorientation</w>, Stanford University Press, 2009"
+          },
+          {
+            "fr": "Stiegler, <w>Prendre soin : De la jeunesse et des générations</w>, Flammarion, 2008",
+            "en": "Stiegler, <w>Taking Care of Youth and the Generations</w>, Stanford University Press, 2010"
+          }
+        ],
+        "strength": "STRONG"
+      }
+    },
+    {
+      "axisId": "ATTENTION",
+      "status": "POSITIONED",
+      "declaredValue": { "kind": "scalar", "value": -0.8 },
+      "epistemicStatus": "EXPLICIT",
+      "salience": "MAJOR",
+      "justification": {
+        "text": {
+          "fr": "Toute sa « pharmacologie de l'attention » repose sur un partage : il y a une attention qu'on forme et qui rassemble — celle de la lecture, du soin, de la science, qui demande du temps long et se transmet — et une captation industrielle qui disperse et standardise, calculée par des machines pour retenir les regards. Stiegler ne défend pas la distraction comme art de vivre, il la diagnostique comme le produit d'une <c>économie de l'attention</c> et il réclame, contre elle, une formation de l'attention : chez l'enfant d'abord, puis tout au long de la vie. La position est donc nettement du côté du recueillement, mais un recueillement qui n'est pas repli sur soi : attention veut dire, chez lui, être pris par ce qui demande du temps.",
+          "en": "His whole 'pharmacology of attention' rests on a distinction: there is an attention that is formed and gathers — that of reading, of care, of science, requiring long time and transmitted across generations — and an industrial capture that disperses and standardises, computed by machines to hold the gaze. Stiegler does not defend distraction as an art of living; he diagnoses it as the product of an <c>attention economy</c>, and demands against it a formation of attention: first in the child, then throughout life. The position thus stands clearly on the recollection side, but a recollection that is not withdrawal into oneself: attention means, for him, being taken hold of by what requires time."
+        },
+        "references": [
+          {
+            "fr": "Stiegler, <w>Prendre soin : De la jeunesse et des générations</w>, Flammarion, 2008",
+            "en": "Stiegler, <w>Taking Care of Youth and the Generations</w>, Stanford University Press, 2010"
+          },
+          {
+            "fr": "Stiegler, <w>États de choc : Bêtise et savoir au XXIe siècle</w>, Fayard/Mille et une nuits, 2012",
+            "en": "Stiegler, <w>States of Shock: Stupidity and Knowledge in the 21st Century</w>, Polity, 2015"
+          }
+        ],
+        "strength": "STRONG"
+      }
+    }
+  ],
+  "structuring": [
+    {
+      "axisId": "TECHNOLOGY",
+      "thesis": {
+        "fr": "La technique n'est pas un moyen que l'humain pourrait maîtriser ou refuser : elle est ce dans quoi il se constitue — un pharmakon dont il faut faire la pharmacologie, c'est-à-dire la politique et la thérapeutique.",
+        "en": "Technics is not a means the human could master or refuse: it is what he constitutes himself in — a pharmakon requiring a pharmacology, that is, a politics and a therapeutics."
+      }
+    },
+    {
+      "axisId": "TIME_ORIENTATION",
+      "thesis": {
+        "fr": "La mémoire est d'abord technique : elle survit dans des supports qui précèdent l'individu, et c'est de leur soin que dépend tout avenir.",
+        "en": "Memory is first of all technical: it survives in supports that precede the individual, and every future depends on the care taken of them."
+      }
+    },
+    {
+      "axisId": "ATTENTION",
+      "thesis": {
+        "fr": "La question politique de notre temps est une question d'attention : qui la forme, qui la capte, et au prix de quels savoirs.",
+        "en": "The political question of our time is a question of attention: who forms it, who captures it, and at the cost of which forms of knowledge."
+      }
+    }
+  ],
+  "updatedAt": "2026-12-24T17:25:00.000Z",
   "validation": { "method": "NOT_VALIDATED" }
 }

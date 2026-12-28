@@ -1,0 +1,27 @@
+{
+  "id": "derrida-vs-stiegler",
+  "from": { "kind": "PHILOSOPHER", "slug": "derrida" },
+  "to": { "kind": "PHILOSOPHER", "slug": "stiegler" },
+  "directness": "ATTESTED",
+  "mode": "REINTERPRETS",
+  "strength": "STRONG",
+  "note": {
+    "fr": "<ph id='stiegler'>Stiegler</ph> est l'élève de <ph id='derrida'>Derrida</ph>, qui a dirigé sa thèse ; <w>Échographies de la télévision</w> (1996) est un livre d'entretiens entre les deux, et c'est le lieu documenté de leur désaccord. Stiegler réinterprète la <c>différance</c> en y inscrivant la technique : l'extériorisation n'est pas un accident de l'humain, elle est son origine — la « faute d'Épiméthée » désigne ce vivant venu au monde sans armes, dont le défaut oblige la prothèse et rend possible toute mémoire. Or c'est très exactement ce geste que Derrida conteste dans le séminaire de 1997-1998 publié sous le titre <w>L'animal que donc je suis</w> : faire d'une faute ou d'un défaut originaire le fondement de ce qui est propre à l'homme — fût-ce pour y voir une chance plutôt qu'une malédiction — reste le schéma anthropocentrique occidental, celui où la supériorité de l'homme ne procède pas d'un don mais d'un manque. Le litige ne porte donc pas sur la place de la technique, ni même sur l'idée d'une origine manquante, mais sur la possibilité de fonder quelque chose sur elle : là où Stiegler en tire une anthropologie et une politique, Derrida refuse que le défaut devienne un fondement, et que le « il faut » qui en procède passe pour une nécessité. Derrida ne nie pas l'origine : il refuse l'origine simple, celle qui serait assez pleine pour fonder un propre.",
+    "en": "<ph id='stiegler'>Stiegler</ph> was the student of <ph id='derrida'>Derrida</ph>, who supervised his doctorate; <w>Echographies of Television</w> (1996) is a book of interviews between the two, and it is the documented site of their disagreement. Stiegler reinterprets <c>différance</c> by inscribing technics within it: exteriorisation is not an accident of the human, it is its origin — the 'fault of Epimetheus' names this living being that came into the world unarmed, whose default obliges the prosthesis and makes all memory possible. Yet this is exactly the gesture Derrida contests in the 1997-1998 seminar published as <w>The Animal That Therefore I Am</w>: making an originary fault or default the foundation of what is proper to man — even in order to see in it a chance rather than a curse — remains the Western anthropocentric schema, in which man's superiority proceeds not from a gift but from a lack. The dispute therefore concerns neither the place of technics nor even the idea of a lacking origin, but the possibility of founding anything upon it: where Stiegler draws from it an anthropology and a politics, Derrida refuses that the default become a foundation, and that the 'one must' arising from it pass for a necessity. Derrida does not deny the origin: he refuses the simple origin, the one full enough to ground a proper."
+  },
+  "sources": [
+    {
+      "fr": "Derrida & Stiegler, Échographies de la télévision, Galilée / INA, 1996",
+      "en": "Derrida & Stiegler, Echographies of Television, Polity, 2002"
+    },
+    {
+      "fr": "Stiegler, La Technique et le temps, t. 1 : La Faute d'Épiméthée, Galilée, 1994",
+      "en": "Stiegler, Technics and Time, 1: The Fault of Epimetheus, Stanford University Press, 1998"
+    },
+    {
+      "fr": "Derrida, L'animal que donc je suis, Galilée, 2006 (séminaire 1997-1998)",
+      "en": "Derrida, The Animal That Therefore I Am, Fordham University Press, 2008 (1997-1998 seminar)"
+    }
+  ],
+  "updatedAt": "2026-12-24T17:25:00.000Z"
+}

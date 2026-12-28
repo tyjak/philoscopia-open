@@ -1,0 +1,12 @@
+{
+  "id": "le-normal-et-le-pathologique",
+  "title": { "fr": "Le Normal et le pathologique", "en": "The Normal and the Pathological" },
+  "originalTitle": "Le Normal et le pathologique",
+  "author": { "slug": "canguilhem", "name": { "fr": "Canguilhem", "en": "Canguilhem" } },
+  "year": 1966,
+  "presentation": {
+    "fr": "Recueil réunissant l'« Essai sur quelques problèmes concernant le normal et le pathologique » (thèse de médecine, 1943) et les « Nouvelles réflexions concernant le normal et le pathologique » (1966). <ph id='canguilhem'>Canguilhem</ph> y conteste la conception de la maladie comme écart quantitatif à une moyenne constatable : le pathologique n'est pas un degré du normal, il est une autre allure de vie, et la santé se définit comme la capacité d'instituer de nouvelles normes. D'où la thèse que la vie est normative — qu'elle pose ses propres normes dans un milieu qui la conditionne en retour — plutôt que simplement régulière et soumise à une mesure extérieure. L'ouvrage achève la critique de l'idée d'une norme donnée, hors du vivant qui la tient.",
+    "en": "A collection bringing together the 'Essay on Some Problems Concerning the Normal and the Pathological' (medical thesis, 1943) and the 'New Reflections Concerning the Normal and the Pathological' (1966). <ph id='canguilhem'>Canguilhem</ph> contests there the conception of illness as a quantitative deviation from an observable average: the pathological is not a degree of the normal, it is another style of life, and health is defined as the capacity to institute new norms. Hence the thesis that life is normative — that it lays down its own norms in a milieu that conditions it in return — rather than merely regular and subject to an external measure. The book completes the critique of the idea of a norm given outside the living being that holds it."
+  },
+  "updatedAt": "2026-12-25T12:40:00.000Z"
+}

@@ -1,17 +1,114 @@
 {
   "kind": "PHILOSOPHER",
-  "stub": true,
   "id": "canguilhem",
-  "name": { "fr": "Canguilhem", "en": "Canguilhem" },
-  "summary": {
-    "fr": "Philosophe et médecin français : historien des sciences de la vie, il distingue le normal du pathologique et pense le vivant comme créateur de ses propres normes.",
-    "en": "French philosopher and physician: a historian of the life sciences, he distinguished the normal from the pathological and conceived the living being as the creator of its own norms."
+  "fullName": {
+    "fr": "Georges Canguilhem",
+    "en": "Georges Canguilhem"
   },
-  "nationality": { "fr": "Français", "en": "French" },
+  "name": {
+    "fr": "Canguilhem",
+    "en": "Canguilhem"
+  },
+  "tagline": {
+    "fr": "La vie est normative avant d'être normale",
+    "en": "Life is normative before it is normal"
+  },
+  "aliases": {
+    "fr": [
+      "Canguilhem"
+    ],
+    "en": [
+      "Canguilhem"
+    ]
+  },
+  "summary": {
+    "fr": "Philosophe et médecin français, historien des sciences de la vie, élève puis successeur de Bachelard à la Sorbonne. Dans <w>Le Normal et le pathologique</w> (1943, augmenté en 1966), il distingue le normal du pathologique sans faire du second un simple écart quantitatif : la maladie est une autre allure de vie, et la santé la capacité d'instituer de nouvelles normes. Le vivant est ainsi créateur de ses propres normes — la vie est normative, et non simplement régulière —, ce qui interdit de la juger à un étalon qui lui serait extérieur. Il a formé plusieurs générations de philosophes et de médecins français, et sa pensée du vivant et de ses normes travaille toute la philosophie de la biologie qui suivra.",
+    "en": "French philosopher and physician, a historian of the life sciences, Bachelard's student and successor at the Sorbonne. In <w>The Normal and the Pathological</w> (1943, expanded in 1966), he distinguishes the normal from the pathological without making the latter a mere quantitative deviation: illness is another style of life, and health the capacity to institute new norms. The living being is thus the creator of its own norms — life is normative, not merely regular — which forbids judging it by a standard external to it. He trained several generations of French philosophers and physicians, and his thought of the living being and its norms runs through all the philosophy of biology that follows."
+  },
+  "nationality": {
+    "fr": "Français",
+    "en": "French"
+  },
   "birth": 1904,
   "death": 1995,
   "language": "fra",
-  "movements": [],
-  "updatedAt": "2026-10-11T00:00:00.000Z",
-  "validation": { "method": "NOT_VALIDATED" }
+  "movements": [
+    "life-philosophy"
+  ],
+  "entries": [
+    {
+      "axisId": "NORMATIVITY",
+      "status": "POSITIONED",
+      "declaredValue": {
+        "kind": "weights",
+        "weights": [
+          0,
+          1
+        ]
+      },
+      "epistemicStatus": "EXPLICIT",
+      "salience": "MAJOR",
+      "justification": {
+        "text": {
+          "fr": "C'est la thèse centrale de <w>Le Normal et le pathologique</w> : il n'y a de norme que pour un vivant, et le vivant est ce qui institue ses normes dans un milieu qui le conditionne en retour. Le pathologique n'est pas un écart mesurable à une moyenne mais une autre allure de vie — une moindre puissance d'instituer — et la santé se définit comme la capacité d'instituer de nouvelles normes. Il en résulte qu'aucune norme n'est donnée avant ceux qui la tiennent, et que la vie ne se juge pas à un étalon extérieur à elle : la biologie n'a pas à importer ses normes d'une physique ou d'une morale qui les prescriraient du dehors.",
+          "en": "This is the central thesis of <w>The Normal and the Pathological</w>: there is a norm only for a living being, and the living being is what institutes its norms within a milieu that conditions it in return. The pathological is not a measurable deviation from an average but another style of life — a lesser power to institute — and health is defined as the capacity to institute new norms. It follows that no norm is given before those who hold it, and that life is not judged by a standard external to it: biology has no need to import its norms from a physics or a morality that would prescribe them from outside."
+        },
+        "references": [
+          {
+            "fr": "Le Normal et le pathologique, PUF, 1966 (1re éd. 1943) — « Essai sur quelques problèmes concernant le normal et le pathologique » et « Nouvelles réflexions concernant le normal et le pathologique »",
+            "en": "Le Normal et le pathologique, PUF, 1966 (1st ed. 1943) — 'Essay on Some Problems Concerning the Normal and the Pathological' and 'New Reflections Concerning the Normal and the Pathological'"
+          }
+        ],
+        "strength": "STRONG"
+      },
+      "note": {
+        "fr": "La normativité appartient au vivant, jamais à la condition inerte : une rivière n'a pas de norme propre, elle est source de normes pour les vivants qui l'habitent — ce que l'axe <ax id='NORMATIVITY' pole='INSTITUTED_NORMS'>la source des normes</ax> permet seul de formuler, faute d'un axe qui portât jusque-là la question de l'institution des normes.",
+        "en": "Normativity belongs to the living being, never to the inert condition: a river has no norm of its own, it is a source of norms for the living beings that inhabit it — which only the axis <ax id='NORMATIVITY' pole='INSTITUTED_NORMS'>the source of norms</ax> allows one to formulate, there being no axis that carried the question of the institution of norms until now."
+      }
+    },
+    {
+      "axisId": "CAUSALITY",
+      "status": "POSITIONED",
+      "declaredValue": {
+        "kind": "weights",
+        "weights": [
+          0,
+          0,
+          1
+        ]
+      },
+      "epistemicStatus": "INFERABLE",
+      "salience": "MAJOR",
+      "justification": {
+        "text": {
+          "fr": "Canguilhem ne tranche pas entre mécanisme et finalisme : il récuse la question ainsi posée, et le vitalisme comme doctrine. Ce qu'il tient, c'est que la vie n'est pas déductible des seules lois physico-chimiques, ni jugeable à un étalon qui lui serait extérieur. Le vivant est ce qui institue ses normes dans un milieu qui le conditionne en retour : « il n'y a de norme que pour un vivant ». C'est pourquoi son refus de toute causalité extérieure au vivant pèse vers le pôle vitaliste, sans se confondre avec un vitalisme métaphysique.",
+          "en": "Canguilhem does not choose between mechanism and finalism: he rejects the question as posed, and vitalism as a doctrine. What he holds is that life cannot be deduced from physico-chemical laws alone, nor judged by a standard external to it. The living being is what institutes its norms in a milieu that conditions it in return: 'there is no norm except for a living being'. Hence his refusal of any causality external to the living being weighs toward the vitalist pole, without amounting to a metaphysical vitalism."
+        },
+        "references": [
+          {
+            "fr": "La connaissance de la vie (1952) ; Le Normal et le pathologique, PUF, 1966 (1re éd. 1943).",
+            "en": "La connaissance de la vie (1952); Le Normal et le pathologique, PUF, 1966 (1st ed. 1943)."
+          }
+        ],
+        "strength": "STRONG"
+      },
+      "note": {
+        "fr": "Attribution au pôle éprouvée, non revendiquée : le dépôt donne l'irréductibilité du vivant et le refus de tout étalon extérieur ; le mot « vitalisme » reste celui du pôle, non de Canguilhem, qui l'écarte comme doctrine.",
+        "en": "The attribution to this pole is tested, not claimed: the corpus gives the irreducibility of the living being and the refusal of any external standard; the word 'vitalism' remains the pole's word, not Canguilhem's, who sets it aside as a doctrine."
+      }
+    }
+  ],
+  "structuring": [
+    {
+      "axisId": "NORMATIVITY",
+      "thesis": {
+        "fr": "La vie est normative : elle pose ses normes dans un milieu qui la conditionne en retour, et rien ne les lui donne du dehors. D'où la conséquence que tout jugement porté sur une configuration doit partir d'un vivant qui en dépend, et non d'un étalon qui la surplombe.",
+        "en": "Life is normative: it lays down its norms within a milieu that conditions it in return, and nothing gives them to it from outside. Hence the consequence that any judgement passed on a configuration must start from a living being that depends on it, and not from a standard that overlooks it."
+      }
+    }
+  ],
+  "updatedAt": "2026-12-26T15:19:09.000Z",
+  "validation": {
+    "method": "NOT_VALIDATED"
+  }
 }

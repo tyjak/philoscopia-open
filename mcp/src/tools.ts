@@ -20,6 +20,7 @@ import {
 import { GUIDE } from "./help.js";
 import { computeOrient } from "./orient.js";
 import { computeSummary, renderSummaryMd } from "./summary.js";
+import { Vault } from "./vault.js";
 import { COLLECTIONS, EXPERTISE_LEVELS, type Workspace } from "./workspace.js";
 
 /* eslint-disable @typescript-eslint/no-explicit-any */
@@ -42,12 +43,20 @@ const CONDUCT: Record<Locale, string> = {
   fr: "Matériau à faire travailler, pas à réciter en bloc : sers-t'en, à petites touches et quand c'est pertinent, pour situer la pensée de la personne (la position classique qu'elle rejoint, son auteur), lui opposer une objection d'une position rivale, la faire réfléchir — après l'avoir laissée s'exprimer, pas à sa place.",
 };
 
+// Point-of-use reminder on vault reads: a reading note mixes the author's
+// words (blockquotes, often with page refs) and the reader's own annotations.
+// The two must never be confused — neither attributed to the wrong person.
+const VAULT_CONDUCT: Record<Locale, string> = {
+  en: "The note belongs to the reader: its blockquotes are the AUTHOR's words (the reader copied them, often with page references), everything else is the reader's own notes. Never merge the two, never attribute the author's claim to the reader or the reader's annotation to the author. This vault is READ-ONLY; never write to it.",
+  fr: "La note appartient au lecteur : ses citations (blocs « > ») sont les mots de l'AUTEUR (recopiés, souvent avec la page), tout le reste est la note propre du lecteur. Ne fusionne jamais les deux, n'attribue pas la thèse de l'auteur au lecteur ni l'annotation du lecteur à l'auteur. Ce vault est en LECTURE SEULE : n'y écris jamais.",
+};
+
 const positionValueShape = z.union([
   z.object({ kind: z.literal("scalar"), value: z.number().min(-1).max(1) }),
   z.object({ kind: z.literal("weights"), weights: z.array(z.number().min(0).max(1)).min(2) }),
 ]);
 
-export function registerTools(server: McpServer, corpus: Corpus, ws: Workspace, locale: Locale) {
+export function registerTools(server: McpServer, corpus: Corpus, ws: Workspace, locale: Locale, vault: Vault) {
   server.registerTool(
     "help",
     {
@@ -614,6 +623,73 @@ export function registerTools(server: McpServer, corpus: Corpus, ws: Workspace, 
     async () => {
       try {
         return asText({ moved: ws.compact() });
+      } catch (error) {
+        return asError(error);
+      }
+    },
+  );
+
+  // ── Obsidian vault (read-only) ─────────────────────────────────────────
+
+  server.registerTool(
+    "vault_list",
+    {
+      title: "List the Obsidian vault",
+      description:
+        "READ-ONLY access to the user's Obsidian vault (when configured via --vault / $PHILOSCOPIA_VAULT / $OBSIDIAN_VAULT_PATH). Without folder: the top-level folder map with note counts. With folder: its notes (title, path, size, modified), direct subfolders, recursive:true for nested notes. Reading notes live under the book's title — this is where to find the user's notes on a text.",
+      inputSchema: {
+        folder: z.string().optional().describe('Vault-relative folder, e.g. "00-Inbox/iPhone" (omit for the folder map)'),
+        recursive: z.boolean().optional().describe("Include notes in nested subfolders"),
+        limit: z.number().int().min(1).max(400).optional(),
+      },
+    },
+    async ({ folder, recursive, limit }) => {
+      try {
+        return asText(vault.list(folder, recursive ?? false, limit ?? 100));
+      } catch (error) {
+        return asError(error);
+      }
+    },
+  );
+
+  server.registerTool(
+    "vault_search",
+    {
+      title: "Search the Obsidian vault",
+      description:
+        "Full-text search across the user's Obsidian notes (markdown, accent- and case-insensitive): returns path, line, nearest heading and a snippet. Optional folder restricts the search. Use it to find what the user wrote on a theme, an author or a word before reading the note with vault_read.",
+      inputSchema: {
+        query: z.string().min(2),
+        folder: z.string().optional().describe("Restrict to this vault-relative folder"),
+        limit: z.number().int().min(1).max(50).optional(),
+      },
+    },
+    async ({ query, folder, limit }) => {
+      try {
+        return asText(vault.search(query, folder, limit ?? 20));
+      } catch (error) {
+        return asError(error);
+      }
+    },
+  );
+
+  server.registerTool(
+    "vault_read",
+    {
+      title: "Read an Obsidian note",
+      description:
+        "Read one note of the user's Obsidian vault, by vault-relative path or by an unambiguous note title (e.g. a book title): frontmatter, headings, content (paged by lines via fromLine/lines; truncated answer carries nextFromLine), outgoing wikilinks and backlinks (which notes link here). Read-only. Reading notes mix the author's quotations (blockquotes) and the reader's own annotations — keep them apart when discussing the note.",
+      inputSchema: {
+        path: z.string().describe("Vault-relative path (e.g. 00-Inbox/iPhone/La nature.md) or an unambiguous note title"),
+        fromLine: z.number().int().min(1).optional().describe("First line (1-based); use nextFromLine of a truncated answer"),
+        lines: z.number().int().min(1).max(400).optional().describe("How many lines (default 200, max 400)"),
+        links: z.boolean().optional().describe("Include outgoing wikilinks and backlinks (default true)"),
+      },
+    },
+    async ({ path, fromLine, lines, links }) => {
+      try {
+        const answer = vault.read(path, { fromLine, lines, links });
+        return asText(typeof answer === "object" && answer !== null ? { ...answer, conduct: VAULT_CONDUCT[locale] } : answer);
       } catch (error) {
         return asError(error);
       }

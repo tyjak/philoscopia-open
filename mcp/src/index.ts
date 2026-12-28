@@ -15,6 +15,7 @@ import { loadCorpus, type Locale } from "./corpus.js";
 import { GUIDE } from "./help.js";
 import { registerPrompts } from "./prompts.js";
 import { registerTools } from "./tools.js";
+import { resolveVaultDir, Vault } from "./vault.js";
 import { Workspace } from "./workspace.js";
 
 function argValue(flag: string): string | undefined {
@@ -29,6 +30,10 @@ async function main() {
     argValue("--workspace") ?? process.env.PHILOSCOPIA_WORKSPACE ?? resolve(homedir(), "my-philosophy"),
   );
   const ws = new Workspace(workspaceDir, corpus);
+  // Optional read-only Obsidian vault (--vault, $PHILOSCOPIA_VAULT, then
+  // $OBSIDIAN_VAULT_PATH): the user's own notes, e.g. reading notes, that a
+  // session can consult and dispute against the framework.
+  const vault = new Vault(resolveVaultDir(argValue("--vault")));
 
   let locale = (argValue("--locale") as Locale) ?? "en";
   // The workspace's user block (expertise, goals, motivations) rides along
@@ -63,12 +68,14 @@ async function main() {
     { name: "philoscopia", version: "0.1.0" },
     { instructions: GUIDE[locale] + userContext },
   );
-  registerTools(server, corpus, ws, locale);
+  registerTools(server, corpus, ws, locale, vault);
   registerPrompts(server, locale);
 
   await server.connect(new StdioServerTransport());
   console.error(
-    `[philoscopia-mcp] serving ${corpus.axes.size} axes · workspace: ${workspaceDir} (${ws.exists() ? "found" : "not initialized"}) · locale: ${locale}`,
+    `[philoscopia-mcp] serving ${corpus.axes.size} axes · workspace: ${workspaceDir} (${ws.exists() ? "found" : "not initialized"}) · vault: ${
+      vault.available ? vault.root : "none"
+    } · locale: ${locale}`,
   );
 }
 

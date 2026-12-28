@@ -11,6 +11,14 @@ import { StdioClientTransport } from "@modelcontextprotocol/sdk/client/stdio.js"
 
 const pkgRoot = fileURLToPath(new URL("..", import.meta.url));
 const workspace = mkdtempSync(join(tmpdir(), "philoscopia-smoke-"));
+// A tiny Obsidian vault to exercise the read-only vault tools.
+const vault = mkdtempSync(join(tmpdir(), "obsidian-smoke-"));
+mkdirSync(join(vault, "phone"), { recursive: true });
+writeFileSync(
+  join(vault, "phone", "La nature.md"),
+  "---\nauteur: Test\ntags: [lecture, nature]\n---\n# La nature\n\n> « La nature est un tout. »\n\nP. 12\n\nMa note : dire [[Communauté]] et [[Lien brisé]].\n",
+);
+writeFileSync(join(vault, "phone", "Communauté.md"), "# Communauté\n\nVoir [[La nature]].\n");
 let failures = 0;
 
 const check = (label, ok, detail = "") => {
@@ -22,7 +30,7 @@ const client = new Client({ name: "smoke", version: "0.0.0" });
 await client.connect(
   new StdioClientTransport({
     command: process.execPath,
-    args: [join(pkgRoot, "dist/index.js"), "--workspace", workspace, "--locale", "fr"],
+    args: [join(pkgRoot, "dist/index.js"), "--workspace", workspace, "--locale", "fr", "--vault", vault],
   }),
 );
 
@@ -34,7 +42,7 @@ const call = async (name, args = {}) => {
 
 // Guidance.
 const tools = await client.listTools();
-check(`22 tools registered (got ${tools.tools.length})`, tools.tools.length === 22);
+check(`25 tools registered (got ${tools.tools.length})`, tools.tools.length === 25);
 
 const instructions = client.getInstructions();
 check("server instructions delivered at init (FR)", Boolean(instructions?.includes("DÉROULÉ TYPE")));
@@ -63,6 +71,42 @@ check(
 const helpText = (await call("help")).text;
 check("help tool returns the localized guide", helpText.includes("record_position") && helpText.includes("RÈGLES DE SOIN"));
 check("guide routes the seven session types", helpText.includes("TYPES DE SESSIONS") && helpText.includes("DIFFICULTÉS"));
+check("guide documents the read-only Obsidian vault tools", helpText.includes("VAULT OBSIDIAN") && helpText.includes("vault_read"));
+
+// Obsidian vault: read-only list / search / read.
+const vaultMap = (await call("vault_list")).json();
+check(
+  "vault_list without folder maps top-level folders with note counts",
+  vaultMap.folders?.some((f) => f.folder === "phone" && f.notes === 2),
+);
+const vaultFolder = (await call("vault_list", { folder: "phone" })).json();
+check(
+  "vault_list on a folder lists titled notes",
+  vaultFolder.notes?.length === 2 && vaultFolder.notes.some((n) => n.title === "La nature"),
+);
+const vaultHits = (await call("vault_search", { query: "nature est un tout" })).json();
+check(
+  "vault_search folds case/diacritics and returns path/line/snippet",
+  vaultHits.hits?.[0]?.path === "phone/La nature.md" && vaultHits.hits[0].line === 7 && vaultHits.hits[0].snippet.includes("tout"),
+);
+const natureNote = (await call("vault_read", { path: "La nature" })).json();
+check(
+  "vault_read resolves a title: frontmatter, headings, wikilinks and backlinks",
+  natureNote.path === "phone/La nature.md" &&
+    natureNote.frontmatter?.auteur === "Test" &&
+    natureNote.wikilinks?.includes("Communauté") &&
+    natureNote.backlinks?.some((b) => b.path === "phone/Communauté.md") &&
+    typeof natureNote.conduct === "string" && natureNote.conduct.includes("LECTURE SEULE"),
+);
+const naturePage = (await call("vault_read", { path: "La nature", fromLine: 6, lines: 2 })).json();
+check(
+  "vault_read pages by lines with truncated + nextFromLine",
+  naturePage.fromLine === 6 && naturePage.toLine === 7 && naturePage.truncated === true && naturePage.nextFromLine === 8,
+);
+const escape = await call("vault_read", { path: "../outside.md" });
+check("vault_read refuses a path escaping the vault", escape.isError);
+const missing = await call("vault_read", { path: "N'existe pas" });
+check("vault_read reports an unknown note politely", missing.isError && missing.text.includes("vault_list"));
 
 const coreAxes = (await call("list_axes")).json();
 const { note: coreNote, ...coreGroups } = coreAxes;
@@ -693,6 +737,7 @@ check(
 );
 
 rmSync(legacy, { recursive: true, force: true });
+rmSync(vault, { recursive: true, force: true });
 
 if (process.argv.includes("--keep")) console.log(`workspace kept: ${workspace}`);
 else rmSync(workspace, { recursive: true, force: true });

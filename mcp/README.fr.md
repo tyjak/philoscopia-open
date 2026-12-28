@@ -29,7 +29,7 @@ Avec Claude Desktop (ou n'importe quel client MCP), ajoutez à la configuration 
 }
 ```
 
-Options : `--workspace <dir>` (par défaut `$PHILOSCOPIA_WORKSPACE`, puis `~/my-philosophy`) et `--locale fr|en` (une fois un espace de travail créé, la locale de son manifeste l'emporte). Dans une configuration client au format JSON, passez à `--workspace` un chemin **absolu** — le `~` n'est développé que par un shell.
+Options : `--workspace <dir>` (par défaut `$PHILOSCOPIA_WORKSPACE`, puis `~/my-philosophy`), `--locale fr|en` (une fois un espace de travail créé, la locale de son manifeste l'emporte) et `--vault <dir>` (vault Obsidian facultatif, en lecture seule ; par défaut `$PHILOSCOPIA_VAULT`, puis `$OBSIDIAN_VAULT_PATH`). Dans une configuration client au format JSON, passez à `--workspace` un chemin **absolu** — le `~` n'est développé que par un shell.
 
 ## Outils
 
@@ -65,6 +65,16 @@ Espace de travail (fichiers locaux, validés contre les schémas à chaque écri
 | `profile_summary` | Couverture, tensions déclenchées, croyances sans fondement, travail en cours ; régénère éventuellement le `summary.md` lisible |
 | `get_syntheses` / `write_synthesis` | Lire les synthèses de profil passées et en écrire une nouvelle : un portrait en prose daté et immuable dans `syntheses/`, croisant positions, carnet et bloc utilisateur (voir la skill `philo-synthesize`) |
 | `compact` | Déplacer les enregistrements clos vers `archive/` (rien n'est supprimé) |
+
+Vault Obsidian (lecture seule, facultatif — quand `--vault` / `$PHILOSCOPIA_VAULT` / `$OBSIDIAN_VAULT_PATH` pointe vers un vault) :
+
+| Outil | Rôle |
+|---|---|
+| `vault_list` | Sans dossier : la carte des dossiers de premier niveau avec le nombre de notes. Avec `folder` : ses notes (titre, chemin, taille, modification), ses sous-dossiers ; `recursive: true` pour les notes imbriquées |
+| `vault_search` | Recherche plein texte dans les notes markdown (insensible aux accents) : chemin, ligne, titre courant, extrait ; `folder` facultatif |
+| `vault_read` | Une note par chemin relatif au vault ou par titre non ambigu : frontmatter, titres, contenu (paginé par lignes via `fromLine`/`lines`), liens wikis sortants et backlinks |
+
+Dans une note de lecture, les blocs « > » sont les mots de l'auteur et tout le reste la note propre du lecteur ; les outils du vault n'écrivent jamais dans le vault.
 
 Le format des fichiers de l'espace de travail est spécifié par les [schémas JSON](../schemas/workspace/) publiés ; chaque écriture est validée contre eux, plus les règles que les schémas ne peuvent porter (une entrée POSITIONED requiert une valeur, les valeurs doivent respecter la forme des pôles de l'axe, les références au référentiel doivent se résoudre). Le serveur ne touche jamais qu'aux fichiers que le format nomme : les fichiers supplémentaires qu'un autre outil garderait dans le même dossier (p. ex. le coffre local de l'application web : `session.json`, `notes/`, `Inbox.md`) sont ignorés, et une référence qui ne se résout plus après une mise à jour du corpus est signalée par `profile_summary`, jamais bloquée à l'écriture.
 

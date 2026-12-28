@@ -29,7 +29,7 @@ With Claude Desktop (or any MCP client), add to the configuration:
 }
 ```
 
-Options: `--workspace <dir>` (default `$PHILOSCOPIA_WORKSPACE`, then `~/my-philosophy`) and `--locale fr|en` (once a workspace exists, its manifest's locale wins). In a JSON client config, pass `--workspace` an **absolute** path — `~` is only expanded by a shell.
+Options: `--workspace <dir>` (default `$PHILOSCOPIA_WORKSPACE`, then `~/my-philosophy`), `--locale fr|en` (once a workspace exists, its manifest's locale wins) and `--vault <dir>` (optional read-only Obsidian vault; default `$PHILOSCOPIA_VAULT`, then `$OBSIDIAN_VAULT_PATH`). In a JSON client config, pass `--workspace` an **absolute** path — `~` is only expanded by a shell.
 
 ## Tools
 
@@ -65,6 +65,16 @@ Workspace (local files, schema-validated on every write):
 | `profile_summary` | Coverage, triggered tensions, ungrounded beliefs, open work; optionally regenerates the readable `summary.md` |
 | `get_syntheses` / `write_synthesis` | Read past profile syntheses and write a new one: a dated, immutable prose portrait in `syntheses/`, crossing positions, carnet and user block (see the `philo-synthesize` skill) |
 | `compact` | Move closed records to `archive/` (nothing is deleted) |
+
+Obsidian vault (read-only, optional — when `--vault` / `$PHILOSCOPIA_VAULT` / `$OBSIDIAN_VAULT_PATH` points to a vault):
+
+| Tool | Purpose |
+|---|---|
+| `vault_list` | Without folder: the top-level folder map with note counts. With `folder`: its notes (title, path, size, modified), subfolders; `recursive: true` for nested notes |
+| `vault_search` | Full-text search across the markdown notes (accent-insensitive): path, line, nearest heading, snippet; optional `folder` |
+| `vault_read` | One note by vault-relative path or unambiguous title: frontmatter, headings, content (paged by lines via `fromLine`/`lines`), outgoing wikilinks and backlinks |
+
+In a reading note, blockquotes (`>`) are the author's words and the rest is the reader's own annotation; vault tools never write to the vault.
 
 The workspace file format is specified by the published [JSON Schemas](../schemas/workspace/); every write is validated against them, plus the rules schemas cannot carry (a POSITIONED entry needs a value, values must fit the axis's pole shape, framework refs must resolve). The server only ever touches the files the format names: extra files another writer keeps in the same folder (e.g. the web app's local vault: `session.json`, `notes/`, `Inbox.md`) are ignored, and a ref that stopped resolving after a corpus update is surfaced by `profile_summary`, never a write blocker.
 
